@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Blog Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mini Blog Viewer</h1>
+    </header>
+
+
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Loading...</p>
+    </div>
+
+    <div id="error" class="hidden"></div>
+
+    <div class="container">
+      <div class="section" id="users-section">
+        <h2>Users</h2>
+        <input type="text" id="userSearch" placeholder="Search users..." />
+        <ul id="users"></ul>
+
+        <h3>Create New User</h3>
+        <form id="userForm">
+          <input type="text" id="newUserName" placeholder="Name" required />
+          <input type="email" id="newUserEmail" placeholder="Email" required />
+          <button type="submit">Add User</button>
+        </form>
+      </div>
+
+      <div class="section" id="posts-section">
+        <h2>Posts</h2>
+        <input type="text" id="postSearch" placeholder="Search posts..." />
+        <ul id="posts"></ul>
+
+
+        <div id="postFormContainer" class="hidden">
+          <h3>Create New Post</h3>
+          <form id="postForm">
+            <input type="text" id="newPostTitle" placeholder="Title" required />
+            <textarea
+              id="newPostBody"
+              placeholder="Post content..."
+              required
+            ></textarea>
+            <button type="submit">Add Post</button>
+          </form>
+        </div>
+      </div>
+    <script src="script.js"></script>
+  </body>
+</html>
